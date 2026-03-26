@@ -1,0 +1,19 @@
+{
+    "guilds": {
+        "1486609387337289840": {
+            "welcome": {
+                "enabled": true,
+                "channelId": "1486609388562284686",
+                "type": "embed",
+                "title": "Hello Traveller!",
+                "description": "Welcome to **ɢᴇɴ𝐬ʜɪɴ ᴡᴏʀʟᴅ**\nYour new home in Teyvat!\n\n🔹 Explore builds, tips, and guides\n🔹 Play, chat, and make new friends\n🔹 Stay updated with events & banners\n🔹 Show off your characters & achievements\n\n💫 Whether you're a beginner or a veteran, you're always welcome here.\n\n📜**Travel Guide:**\n✦     [ᶻᶻ․self・role・](https://discord.com/channels/1485992751748218900/1486007215809888408)\n✦     [⌑free・talk](https://discord.com/channels/1485992751748218900/1486011505660137562)\n✦     [⌑help](https://discord.com/channels/1485992751748218900/1486017481779839016) & [⌑report](https://discord.com/channels/1485992751748218900/1486021748246970599)",
+                "footer": {
+                    "text": "genshin world",
+                    "icon": ""
+                },
+                "image": "",
+                "showAvatar": true
+            }
+        }
+    }
+}

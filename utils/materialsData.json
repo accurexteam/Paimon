@@ -1,0 +1,14 @@
+{
+  "raiden": {
+    "boss": "Storm Beads",
+    "local": "Amakumo Fruit",
+    "common": "Handguard",
+    "talent": "Light Books"
+  },
+  "nahida": {
+    "boss": "Quelled Creeper",
+    "local": "Kalpalata Lotus",
+    "common": "Fungal Spores",
+    "talent": "Ingenuity Books"
+  }
+}

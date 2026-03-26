@@ -1,0 +1,13 @@
+node_modules/
+.env
+config.json
+data.json
+package-lock.json
+src/data/*.json
+!src/data/guilds.json
+
+tmp/
+.vscode/
+.idea/
+.DS_Store
+
